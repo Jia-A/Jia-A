@@ -25,6 +25,8 @@ Frontend engineer, 3 years shipping production React/Next.js for Australian e-co
 
 I build with Claude Code every day. I own the spec and the decisions, the agent does the typing, and I verify everything before it ships. The skill I care about most is catching the agent when it's confidently wrong.
 
+Used Claude Code in production: optimised a storefront for AI answers (AEO/GEO), cleared 2,000+ SEMrush issues and wrote validated JSON-LD, so the site started appearing correctly in ChatGPT and Claude answers. Also sped up Figma → component builds.
+
 ### Stack
 
 `React` `Next.js` `TypeScript` `Tailwind CSS` `Node.js` `Hono` `Prisma` `PostgreSQL` `Storybook`
