@@ -1,24 +1,34 @@
-# Hi, I'm Jiya 👋
+## Hi, I'm Jiya 👋
 
-Frontend Engineer with 3 years of production experience building 
-scalable B2C platforms for Australian companies.
+Frontend engineer, 3 years shipping production React/Next.js for Australian e-commerce brands. Now building full-stack products with AI inside them.
 
-## What I've shipped
-- Reduced LCP from 8–10s to 1.5–2s on a 1M+ user e-commerce platform
-- Built A/B testing and personalisation infrastructure using Builder.io
-- Led frontend development of a full brand launch (Wolstead)
-- Built and refactored 500+ components in a composable commerce architecture
+📍 Madhya Pradesh, India · open to relocation · available immediately
 
-## Currently building
-- [Quill](https://lets-quill.vercel.app) — AI-powered publishing platform. 
-  Next.js, Hono, Prisma, PostgreSQL, Gemini API.
+---
 
-## Stack
-React · Next.js · TypeScript · TailwindCSS · PostgreSQL · Prisma
+### What I've shipped
 
-## Looking for
-Frontend Engineer open to full-time roles worldwide. Available immediately.
+- **Made a 1M+ user storefront fast:** cut LCP from 8–10s to 1.5–2s
+- **Built 500+ reusable components** in a composable commerce architecture, themed across multiple brands
+- **Led the frontend for a full brand launch** (Wolstead), from first component to go-live
+- **Built A/B testing and personalisation infrastructure** with Builder.io
 
-📬 agrawaljia2011@gmail.com
-🔗 [LinkedIn](https://linkedin.com/in/jiyaagrawal) · 
-   [Portfolio](https://jiyaagrawal.netlify.app)
+### What I'm building
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**Quill**](https://lets-quill.vercel.app) | Long-form writing platform: inline reader comments, team drafts, and AI that turns an article into a ready-to-publish LinkedIn post. | Next.js · Hono · Prisma · PostgreSQL · Llama on Cloudflare Workers AI |
+| [**Hanko**](https://hankostudio.vercel.app) | Digital seal studio: pull a hanko out of any image or PDF, generate one from your name (AI turns Latin names into kanji), and stamp it onto a PDF right in the browser. | Next.js · Gemini API |
+| **Context Lens** _(in progress)_ | Shows whether a change to an AI app (a prompt, a document, a tool, a model) made it worse or more expensive | Next.js · TypeScript |
+
+### How I work with AI
+
+I build with Claude Code every day. I own the spec and the decisions, the agent does the typing, and I verify everything before it ships. The skill I care about most is catching the agent when it's confidently wrong.
+
+### Stack
+
+`React` `Next.js` `TypeScript` `Tailwind CSS` `Node.js` `Hono` `Prisma` `PostgreSQL` `Storybook`
+
+---
+
+📫 [agrawaljia2011@gmail.com](mailto:agrawaljia2011@gmail.com) · [LinkedIn](https://linkedin.com/in/jiyaagrawal) · [Portfolio](https://jiyaagrawal.netlify.app)
