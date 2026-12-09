@@ -17,7 +17,7 @@ Frontend engineer, 3 years shipping production React/Next.js for Australian e-co
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Caliper**](https://caliper-audit.vercel.app/) | Measures how long an AI feature makes users wait, from click to first word, in a real browser. Splits the wait into steps and names the slowest. CLI + optional server timings, both on npm. | TypeScript · Node.js · Playwright |
+| [**Caliper**](https://caliper-audit.vercel.app/) | Measures how long an AI feature makes users wait, from click to first word, in a real browser. Splits the wait into steps and names the slowest. CLI + optional server timings, both on npm. [npm](https://www.npmjs.com/package/caliper-ai) | TypeScript · Node.js · Playwright |
 | [**Quill**](https://lets-quill.vercel.app) | Long-form writing platform: inline reader comments, team drafts, and AI that turns an article into a ready-to-publish LinkedIn post. | Next.js · Hono · Prisma · PostgreSQL · Llama on Cloudflare Workers AI |
 | [**Hanko**](https://hankostudio.vercel.app) | Digital seal studio: pull a hanko out of any image or PDF, generate one from your name (AI turns Latin names into kanji), and stamp it onto a PDF right in the browser. | Next.js · Gemini API |
 
@@ -30,7 +30,7 @@ Used Claude Code in production: optimised a storefront for AI answers (AEO/GEO),
 
 ### Stack
 
-`React` `Next.js` `TypeScript` `Tailwind CSS` `Node.js` `Hono` `Prisma` `PostgreSQL` `Storybook`
+`React` `Next.js` `TypeScript` `Tailwind CSS` `Node.js` `Hono` `Prisma` `PostgreSQL` `Storybook` `Playwright` `Cloudflare workers`
 
 ---
 
